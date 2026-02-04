@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Valentine 💖</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(to bottom, #ffafbd, #ffc3a0);
+  color: #fff;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+header {
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 2.7rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2rem;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  margin: 30px auto;
+  padding: 25px;
+  max-width: 750px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+  animation: fadeIn 1.2s ease;
+}
+
+.card h2 {
+  margin-bottom: 15px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 15px;
+  margin: 15px 0;
+}
+
+.prompt, .message, .letter {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.music-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+footer {
+  margin: 40px 0 20px;
+  font-size: 1.2rem;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>💖 Happy Valentine’s Day 💖</h1>
+  <p>Every heartbeat is yours</p>
+</header>
+
+<!-- 🎵 Background Music -->
+<audio id="bgMusic" autoplay loop>
+  <source src="love.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()">🔊 Music</button>
+
+<!-- 💕 Romantic AI Image -->
+<section class="card">
+  <h2>💕 To Cherry Rose</h2>
+  <img src="image.png" alt="Romantic Valentine">
+  <p class="prompt">
+   Hi Miss Delgado
+</section>
+
+<!-- 💌 Sweet Message -->
+<section class="card">
+  <h2>💌 </h2>
+  <p class="message">
+"Happy Valentine’s Day! I just wanted to take a moment to tell you how much I truly enjoy having you in my life. Even though we’re still getting to know each other, I can’t help but feel that every conversation with you, every smile, and every little moment we share makes my days brighter. You have this way of making ordinary moments feel special, and I find myself looking forward to learning more about you every day. I don’t know what the future holds, but I do know that right now, thinking about you brings so much happiness to my heart. I hope this Valentine’s Day brings you as much joy as you bring to me, and that we continue to make wonderful memories together.
+"Every time I think of you, it feels like a little light brightens my day. On this special day, I just want you to know how much you mean to me. Happy Valentine’s Day Che!" 
+
+</section>
+
+<!-- 🌹 Cute & Playful -->
+<section class="card">
+  <h2>🌹CHE🌹 </h2>
+  <img src="flowers.png" alt="Cute Valentine">
+  <p class="prompt">
+   😘
+  </p>
+</section>
+
+<!-- 🔥 Passionate Love Letter -->
+<section class="card">
+  <h2></h2>
+  <p class="letter">
+   "Roses are red, violets are blue… I can’t stop thinking about how amazing you are, and I hope you’re thinking of me too!
+  </p>
+</section>
+
+<footer>
+  💘FROM  DODOY 💘
+</footer>
+
+<script>
+const music = document.getElementById("bgMusic");
+let playing = true;
+
+function toggleMusic() {
+  if (playing) {
+    music.pause();
+  } else {
+    music.play();
+  }
+  playing = !playing;
+}
+</script>
+
+</body>
+</html>
